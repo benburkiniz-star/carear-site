@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://benburkiniz-star.github.io/carear-site/sitemap.xml
